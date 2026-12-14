@@ -56,6 +56,17 @@ public class Main {
 
         System.out.println("Total credits: "
                 + totalCredits(students));
+
+        System.out.println("\n===== ERROR HANDLING TEST =====");
+
+        Student test = new Student("Test Student", "006", "IT");
+
+        test.updateGPA(5.0);
+        test.addCredits(-10);
+        course.addStudent(test, 10);
+
+        System.out.println("Test student GPA: " + test.getGpa());
+        System.out.println("Test student credits: " + test.getCredits());
     }
 
     public static Student getTopStudent(Student[] arr) {
