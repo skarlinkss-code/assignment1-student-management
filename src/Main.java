@@ -40,7 +40,7 @@ public class Main {
         System.out.println("\n===== COURSE INFORMATION =====");
         System.out.println(course.toString());
 
-        System.out.printf("Average GPA: %.2f%n",
+        System.out.printf(java.util.Locale.US, "Average GPA: %.2f%n",
                 course.courseAverageGPA());
 
         System.out.println("Highest credit student: "

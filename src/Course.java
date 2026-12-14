@@ -74,6 +74,6 @@ public class Course {
         return "Course: " + courseName +
                 ", Instructor: " + instructor +
                 ", Students: " + count +
-                ", Average GPA: " + courseAverageGPA();
+                ", Average GPA: " + String.format(java.util.Locale.US, "%.2f", courseAverageGPA());
     }
 }
